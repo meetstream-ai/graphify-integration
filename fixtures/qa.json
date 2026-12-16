@@ -1,0 +1,10 @@
+{
+  "project": "qa",
+  "meetings": {
+    "qa-call": {
+      "approved": true,
+      "started": "2026-12-15T12:00:00Z",
+      "file": "qa-call.json"
+    }
+  }
+}

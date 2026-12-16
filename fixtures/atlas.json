@@ -1,0 +1,7 @@
+{
+  "project": "atlas",
+  "meetings": {
+    "plan": {"approved": true, "started": "2026-12-01T12:00:00Z", "file": "plan.json"},
+    "review": {"approved": true, "started": "2026-12-03T10:00:00Z", "file": "review.json"}
+  }
+}

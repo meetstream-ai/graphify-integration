@@ -1,0 +1,13 @@
+/.scratch/
+/.venv/
+/.local/
+/.env*
+/private/
+/graphify-out/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.sqlite*
+*.log
+
+**/graphify-out/cache/

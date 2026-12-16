@@ -1,0 +1,12 @@
+[
+  {
+    "speaker": "Fictional QA speaker",
+    "start_time": 0,
+    "transcript": "This is a synthetic test meeting."
+  },
+  {
+    "speaker": "Fictional QA speaker",
+    "start_time": 21,
+    "transcript": "The blue notebook goes to the library on Tuesday."
+  }
+]
